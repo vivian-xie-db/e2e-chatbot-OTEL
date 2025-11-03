@@ -1,6 +1,11 @@
 # E2E Chatbot with OpenTelemetry Integration
 
 A modern, production-ready chatbot application built with Dash and integrated with OpenTelemetry (OTEL) for comprehensive observability. This application connects to Databricks Model Serving endpoints and exports traces, metrics, and logs to Databricks Unity Catalog for monitoring and analysis.
+![](assets/chatbot0.png)
+![](assets/chatbot2.png)
+![](assets/chatbot01.png)
+![](assets/chatbot02.png)
+![](assets/chatbot03.png)
 
 ## 🌟 Features
 
