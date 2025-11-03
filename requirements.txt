@@ -1,0 +1,22 @@
+# E2E Chatbot with OpenTelemetry Requirements
+
+# Web Framework
+Flask==3.0.0
+flask-cors==4.0.0
+
+# OpenTelemetry Core
+opentelemetry-api==1.21.0
+opentelemetry-sdk==1.21.0
+
+# OpenTelemetry Instrumentation
+opentelemetry-instrumentation-flask==0.42b0
+opentelemetry-instrumentation-requests==0.42b0
+
+# OpenTelemetry Exporters
+opentelemetry-exporter-otlp-proto-http==1.21.0
+
+# Environment & Configuration
+python-dotenv==1.0.0
+
+# Utilities
+requests==2.31.0
